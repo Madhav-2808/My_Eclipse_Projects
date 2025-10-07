@@ -1,4 +1,3 @@
-
 package com.encora.web.MyService;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -8,10 +7,8 @@ import com.encora.web.model.User;
 
 @Service
 public class UserService {
-
     @Autowired
     private UserRepository userRepository;
-
     public String getUserNameById(Long id) {
         return userRepository.findById(id)
                 .map(User::getName)  
